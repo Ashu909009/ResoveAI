@@ -1,0 +1,62 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@400;500&display=swap");
+
+:root {
+  --bg: #f6f7f9;
+  --surface: #ffffff;
+  --border: #e2e5eb;
+  --text: #171a21;
+  --text-muted: #626878;
+  --accent: #3454d1;
+  --accent-hover: #2943ab;
+  --accent-soft: #eaeefb;
+
+  --status-open: #4b5568;
+  --status-open-bg: #eef0f4;
+  --status-escalated: #b45309;
+  --status-escalated-bg: #fdf1e0;
+  --status-human: #6d28d9;
+  --status-human-bg: #f1eafd;
+  --status-resolved: #15803d;
+  --status-resolved-bg: #e8f5ec;
+
+  --radius: 10px;
+  --font-ui: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  padding: 0;
+  margin: 0;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-ui);
+  -webkit-font-smoothing: antialiased;
+}
+
+a {
+  color: inherit;
+}
+
+button {
+  font-family: inherit;
+}
+
+:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}
